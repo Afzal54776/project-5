@@ -1,0 +1,63 @@
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #e0f7f1;
+    }
+
+    header {
+      background: #fcee09;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    header .logo {
+      font-weight: bold;
+      background: black;
+      color: yellow;
+      padding: 5px 10px;
+      border-radius: 4px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .cta-button {
+      background: black;
+      color: yellow;
+      padding: 8px 15px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .banner {
+      background: #2522b3;
+      color: yellow;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .marquee {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .marquee div {
+      background: black;
+      color: yellow;
+      padding: 10px 20px;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .rocket {
+      margin-top: 30px;
+    }
